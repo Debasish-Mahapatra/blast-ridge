@@ -1,4 +1,4 @@
-# Blast Ridge
+# Blast Ridge v0.3
 
 A turn-based artillery game for 2–8 players on one Mac. Pick a rival on the rotating map, then aim across the hills between you. Every crater and dirt wall stays on the battlefield, even when the next player attacks from a different direction.
 
