@@ -1,0 +1,5 @@
+.DS_Store
+*.app/
+.build/
+Launcher.iconset/
+__pycache__/
